@@ -43,6 +43,7 @@
 - 📱 Мобильная разработка 📱
 - 📡 Протоколы компьютерного взаимодействия 📡
 - 🚦 Теория автоматов 🚦
+- ✨ Машинное обучение ✨
 
 ## Аналогичные репозитории
 - [DaniilSavin / vyatsu-fkfmn-favt](https://github.com/DaniilSavin/vyatsu-fkfmn-favt/tree/main)

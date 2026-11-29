@@ -40,6 +40,7 @@
 - 🖥️ Имитационное моделирование 🖥️
 - 🛠️ Производственная практика №1 🛠️
 - 📐 Вычислительная геометрия 📐
+- 🌿 Мобильная разработка 🌿
 
 ## Аналогичные репозитории
 - [DaniilSavin / vyatsu-fkfmn-favt](https://github.com/DaniilSavin/vyatsu-fkfmn-favt/tree/main)

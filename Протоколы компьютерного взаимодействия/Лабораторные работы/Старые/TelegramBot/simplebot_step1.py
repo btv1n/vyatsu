@@ -1,6 +1,6 @@
 import telebot
 #Помещаем токен, который получили ранее, в переменную.
-token = '5753171744:AAGkMPEQEky9SrOnRNKFvIauXVI819h2ueA'
+token = 'Your Token'
 bot = telebot.TeleBot(token)
 #Создаем переменную bot.
 #Это объект. Внутри него уже есть функции, которые мы будем вызывать
